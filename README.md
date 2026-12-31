@@ -1,5 +1,13 @@
 # GodotIK
 
+## Note
+> **Archived.** Godot 4.6 offers native inverse kinematics now
+> with multiple solvers and joint constraints.
+>
+> I recommend using https://godotengine.org/article/inverse-kinematics-returns-to-godot-4-6/
+> for new projects.
+>
+> Thanks everyone who supported this. Do not go gentle into that good night.
 ## 3D Inverse Kinematics for Godot 4.3+
 
 > I needed IK. People said IK was hard. I did it anyway.
